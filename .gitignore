@@ -1,0 +1,80 @@
+# Byte-compiled / optimized / DLLs
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env/
+.venv
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Pytest cache
+.pytest_cache/
+
+# VSCode/IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python packaging
+pip-wheel-metadata/
+
+# Model artifacts / large files
+*.safetensors
+*.pt
+*.ckpt
+*.bin
+iona_superior/model.safetensors
+iona_superior/checkpoint-*/
+
+# Data and logs
+*.log
+data/
+logs/
+
+# HuggingFace
+.cache/
+.huggingface/
+
+# Local notebooks
+.ipynb_checkpoints/
+
+# Secrets
+.env.local
+
+# Ignore egg and wheel output
+*.egg
+*.whl
+
+# Large model and checkpoint folders (don't commit binary checkpoints or full models)
+enhanced_iona_bot/archive/old_models/
+enhanced_iona_bot/iona_superior/
+enhanced_iona_bot/production/models/
+# Local model artifacts (catch-all)
+**/checkpoints/
+**/checkpoint-*/
+**/*.safetensors
+**/*.pt
+**/*.bin
+
+# Local data and model caches
+/data/
+/models/
+
+# Ignore any remaining large files by extension
+*.pth
+*.pt
+*.safetensors
+*.ckpt

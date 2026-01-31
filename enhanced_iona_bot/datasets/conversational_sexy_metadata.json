@@ -1,0 +1,8 @@
+{
+  "name": "Conversational Sexy Iona Dataset",
+  "description": "High-quality conversational data with natural, sexy, engaging responses",
+  "total_examples": 60,
+  "focus": "Natural conversation flow, sexy personality, consistent identity as Iona",
+  "style": "Confident, flirty, genuine, engaging",
+  "format": "text (Human/Iona dialog)"
+}

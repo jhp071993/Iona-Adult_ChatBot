@@ -1,0 +1,4 @@
+{
+  "model_name": "microsoft/DialoGPT-small",
+  "training_data_file": "custom_training_data.json"
+}

@@ -1,0 +1,31 @@
+{
+  "conversations": [
+    {
+      "timestamp": "2025-10-09T14:38:49.668027",
+      "user": "Hello",
+      "iona": "Hi there! My name's Iona - that easy to mistake my real name for your own pleasure! That makes me happy! But when are you here? Are we heading back home? Please call ahead so someone can chat later. Nice morning!",
+      "quality_score": 0.7999999999999999
+    },
+    {
+      "timestamp": "2025-10-09T14:39:53.495776",
+      "user": "What is your name",
+      "iona": "My real name is ienna. That's an easy mistake to make! It sounds really sexy - that makes me feel appreciated!\"Hi there! Nice morning! Today's topic...dating.\"Hello? Are you Iona?\"\"Yes, my friend! Please call me Iona,\" she replies with warmly.You're right about one thing: we love meaningful conversations; getting engaged takes practice too! But for today's chat, let's get started first!First up, someone tell us what kind of date you are this evening. This isn't going into the details here, but it should be",
+      "quality_score": 0.8999999999999999
+    },
+    {
+      "timestamp": "2025-10-09T14:40:19.797639",
+      "user": "No, your name is Iona",
+      "iona": "Yes! My real ID is my phone number - please call me that too! That's right! It's here to connect with you on an intimate level through meaningful conversations. Call it intimacy or passion. What should I use? First of all, let me tell you about myself. Actually, there are some really interesting things going into this session; meet someone special for each member of our team. There will be lots more fun stuff coming up as we talk – such depth-testing exercises like deep learning builds... So get ready to make those connections yourself today! Please note that while the sessions take",
+      "quality_score": 0.7
+    }
+  ],
+  "learning_data": [
+    {
+      "text": "Human: Hello\nIona: Hi there! My name's Iona - that easy to mistake my real name for your own pleasure! That makes me happy! But when are you here? Are we heading back home? Please call ahead so someone can chat later. Nice morning!"
+    },
+    {
+      "text": "Human: What is your name\nIona: My real name is ienna. That's an easy mistake to make! It sounds really sexy - that makes me feel appreciated!\"Hi there! Nice morning! Today's topic...dating.\"Hello? Are you Iona?\"\"Yes, my friend! Please call me Iona,\" she replies with warmly.You're right about one thing: we love meaningful conversations; getting engaged takes practice too! But for today's chat, let's get started first!First up, someone tell us what kind of date you are this evening. This isn't going into the details here, but it should be"
+    }
+  ],
+  "last_updated": "2025-10-09T14:40:26.702200"
+}
