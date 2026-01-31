@@ -1,6 +1,6 @@
 # Iona — Conversational AI experiments & tools 🧠💬
 
-[![tests](https://github.com/jhp071993/Iona/actions/workflows/python-package.yml/badge.svg)](https://github.com/jhp071993/Iona/actions/workflows/python-package.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![tests](https://github.com/jhp071993/Iona-Adult_ChatBot/actions/workflows/python-package.yml/badge.svg)](https://github.com/jhp071993/Iona-Adult_ChatBot/actions/workflows/python-package.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Iona is a small collection of Python-based conversational agents and experimentation tooling. This repo contains:
 - pattern-based chatbots (e.g., **Smart Iona**) designed for fast, deterministic replies,

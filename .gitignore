@@ -78,3 +78,6 @@ enhanced_iona_bot/production/models/
 *.pt
 *.safetensors
 *.ckpt
+
+# Local git backup created by cleanup process
+.git_backup/
